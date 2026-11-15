@@ -40,6 +40,8 @@ SUPERSEDED = [
     (r"Double Intractability", "old paper title"),
     (r"Powering Your Agentic Future", "old white-paper title"),
     (r"Pruned KV Cache Inference", "old evo-memory title"),
+    (r"\bF1\b[^.]{0,80}\b(28\.9|19\.0|32\.6)\b|\b(28\.9|19\.0|32\.6)\b[^.]{0,20}\bF1\b", "inflated KV cache F1 (bug)"),
+    (r"UCL_NLP_2026", "KV cache report: never link"),
     (r"currently[^.]{0,40}\bat Ki\b", "Ki role is past (Jun-Sep 2026)"),
     (r"Graduate visa from September 2026", "old visa wording"),
 ]
