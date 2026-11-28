@@ -3,9 +3,9 @@
 Locations and formats only. Site = `docs/index.html`; Profile = `../mathisweil/README.md` (repo mathisweil/mathisweil); CV = `cv/mathis-weil-cv.docx` (published as `docs/assets/mathis-weil-cv.pdf` and `../mathisweil/assets/mathis-weil-cv.pdf`, byte-identical). "Manual" places need Mathis's own login.
 
 ## Status, availability, visa
-- Site: `p.status` in the hero ("**Open to ... in London.** Eligible for the UK Graduate visa, no sponsorship needed."); the meta description and `og:description` (identical, ≤ 160 characters); the lede `p.lede` ("I have just finished ...") goes stale with a new job.
+- Site: `p.status` in the hero ("**Open to ... in London.** Eligible for the UK graduate visa; no sponsorship needed."); the meta description and `og:description` (identical, ≤ 160 characters); the lede `p.lede` ("I have just finished ...") goes stale with a new job.
 - Profile: the status paragraph under the link row (same sentences); the opening paragraph; a News bullet `- **Mon YYYY** · ...` at the top of `## News`.
-- CV: header line 2 "Curriculum Vitae | Eligible for the UK Graduate visa, no sponsorship needed".
+- CV: header line 2 "Curriculum Vitae | Eligible for the UK graduate visa; no sponsorship needed".
 - Wording is fixed: "Eligible for" (not "holding") the visa. Ask before changing it.
 - Manual: LinkedIn headline and Open-to-work.
 
@@ -17,9 +17,9 @@ Locations and formats only. Site = `docs/index.html`; Profile = `../mathisweil/R
 - Manual: LinkedIn Experience, OpenReview career history, ORCID employment, GitHub `company` field.
 
 ## Education and thesis status
-- Site: `#background` rows for the MSc (thesis submitted September 2026, result pending; module marks) and BSc (First Class Honours, 83%); the thesis entry `article#thesis` in `#research`.
+- Site: `#background` rows for the MSc (Distinction; module marks) and BSc (First Class Honours, 83%); the thesis entry `article#thesis` in `#research`.
 - Profile: `## Background`; the thesis section under `## Research`; News.
-- CV: EDUCATION (thesis line, module marks); never state an MSc classification until Mathis gives it.
+- CV: EDUCATION (Distinction, thesis line, module marks).
 
 ## The paper
 - Site `article#paper`: title, kicker "NeurIPS 2026 · BeNTo", authors (`<strong>Mathis Weil</strong>`, `*` for equal contribution), venue line, links row (Paper, Code, Checkpoints), findings, Role line, two figures, BibTeX.

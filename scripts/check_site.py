@@ -39,11 +39,13 @@ SUPERSEDED = [
     (r"(TF-IDF|BM25)[^.]{0,60}every (retrieval )?metric", "superseded SkillFindr comparison"),
     (r"Double Intractability", "old paper title"),
     (r"Powering Your Agentic Future", "old white-paper title"),
-    (r"Pruned KV Cache Inference", "old evo-memory title"),
     (r"\bF1\b[^.]{0,80}\b(28\.9|19\.0|32\.6)\b|\b(28\.9|19\.0|32\.6)\b[^.]{0,20}\bF1\b", "inflated KV cache F1 (bug)"),
     (r"UCL_NLP_2026", "KV cache report: never link"),
     (r"currently[^.]{0,40}\bat Ki\b", "Ki role is past (Jun-Sep 2026)"),
     (r"Graduate visa from September 2026", "old visa wording"),
+    (r"result pending", "MSc result: Distinction"),
+    (r"Llama-3\.2-1B(?!-Instruct)", "KV model: Llama-3.2-1B-Instruct"),
+    (r"eight universities", "Bidwells: 1st of 9 teams, with Oxford and Cambridge teams among them"),
 ]
 PHONE = [re.compile(r"\+\d{1,3}[\s.-]?\(?\d{1,4}\)?(?:[\s.-]?\d{2,4}){2,4}"),
          re.compile(r"\b0\d{4}\s?\d{6}\b")]
